@@ -1,0 +1,15 @@
+meta {
+  name: Update screening
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{baseUrl}}/screenings/{{screeningId}}
+  body: json
+  auth: none
+}
+
+body:json {
+  {"startsAt": "2030-01-16T20:00:00", "ticketPrice": 15.00, "hallId": {{hallId}}, "filmId": {{filmId}}}
+}

@@ -1,0 +1,6 @@
+target/
+*.class
+data/
+*.db
+*.db-wal
+*.db-shm

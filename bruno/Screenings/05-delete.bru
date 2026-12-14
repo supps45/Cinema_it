@@ -1,0 +1,11 @@
+meta {
+  name: Delete screening
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/screenings/{{screeningId}}
+  body: none
+  auth: none
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Create hall
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/halls
+  body: json
+  auth: none
+}
+
+body:json {
+  {"name": "Main Hall"}
+}
+
+script:post-response {
+  bru.setVar("hallId", res.body.id);
+}

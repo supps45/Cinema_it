@@ -1,0 +1,15 @@
+meta {
+  name: Create SHORT film
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/films
+  body: json
+  auth: none
+}
+
+body:json {
+  {"type": "SHORT", "title": "Last Light", "durationMinutes": 15, "rating": 7.50}
+}

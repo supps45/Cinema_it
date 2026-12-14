@@ -1,0 +1,19 @@
+meta {
+  name: Create FEATURE film
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/films
+  body: json
+  auth: none
+}
+
+body:json {
+  {"type": "FEATURE", "title": "Dune", "durationMinutes": 155, "genre": "Sci-Fi", "ageRating": 16}
+}
+
+script:post-response {
+  bru.setVar("filmId", res.body.id);
+}

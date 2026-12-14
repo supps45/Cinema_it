@@ -1,0 +1,15 @@
+meta {
+  name: Update FEATURE film
+  type: http
+  seq: 6
+}
+
+put {
+  url: {{baseUrl}}/films/{{filmId}}
+  body: json
+  auth: none
+}
+
+body:json {
+  {"type": "FEATURE", "title": "Dune: Part Two", "durationMinutes": 166, "genre": "Sci-Fi", "ageRating": 16}
+}

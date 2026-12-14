@@ -1,0 +1,14 @@
+services:
+  app:
+    build:
+      context: .
+      target: server
+    ports:
+      - "8080:8080"
+    environment:
+      DB_URL: jdbc:sqlite:/data/cinema.db
+    volumes:
+      - cinema-data:/data
+
+volumes:
+  cinema-data:

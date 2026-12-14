@@ -1,0 +1,11 @@
+meta {
+  name: Delete film
+  type: http
+  seq: 2
+}
+
+delete {
+  url: {{baseUrl}}/films/{{filmId}}
+  body: none
+  auth: none
+}

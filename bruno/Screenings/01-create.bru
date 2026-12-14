@@ -1,0 +1,19 @@
+meta {
+  name: Create screening
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/screenings
+  body: json
+  auth: none
+}
+
+body:json {
+  {"startsAt": "2030-01-15T19:00:00", "ticketPrice": 12.50, "hallId": {{hallId}}, "filmId": {{filmId}}}
+}
+
+script:post-response {
+  bru.setVar("screeningId", res.body.id);
+}

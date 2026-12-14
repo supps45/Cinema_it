@@ -1,0 +1,15 @@
+meta {
+  name: Create DOCUMENTARY film
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/films
+  body: json
+  auth: none
+}
+
+body:json {
+  {"type": "DOCUMENTARY", "title": "Deep Sea", "durationMinutes": 90, "topic": "Ocean", "releaseYear": 2024}
+}

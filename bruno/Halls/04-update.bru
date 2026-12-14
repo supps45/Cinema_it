@@ -1,0 +1,15 @@
+meta {
+  name: Update hall
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{baseUrl}}/halls/{{hallId}}
+  body: json
+  auth: none
+}
+
+body:json {
+  {"name": "Grand Hall"}
+}

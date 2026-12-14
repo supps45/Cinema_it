@@ -1,0 +1,15 @@
+meta {
+  name: Create screening (400 demo)
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/screenings
+  body: json
+  auth: none
+}
+
+body:json {
+  {"startsAt": "2020-01-01T10:00:00", "ticketPrice": 12.50, "hallId": 1, "filmId": 1}
+}
